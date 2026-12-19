@@ -1,0 +1,112 @@
+[
+  {
+    "id": "HN01",
+    "nguoi_gui": "Chưa rõ (Zalo 0396318158)",
+    "mon_hoc": "Toán rời rạc",
+    "khung_gio": "Chiều T3/T5 (14h-17h)",
+    "dia_diem": "Thư viện ĐHSP Huế",
+    "muc_tieu": "Ôn chung, sống sót qua giữa kỳ",
+    "lien_he": "Zalo: 0396318158",
+    "an_toan": "Ổn",
+    "ly_do_canh_bao": ""
+  },
+  {
+    "id": "HN02",
+    "nguoi_gui": "Chưa rõ (Zalo 0968685012)",
+    "mon_hoc": "Toán rời rạc",
+    "khung_gio": "Tối T7/CN (19h-22h)",
+    "dia_diem": "Online qua Meet",
+    "muc_tieu": "Cày bài tập chương 2-3",
+    "lien_he": "Zalo: 0968685012",
+    "an_toan": "Ổn",
+    "ly_do_canh_bao": ""
+  },
+  {
+    "id": "HN03",
+    "nguoi_gui": "Lan",
+    "mon_hoc": "Speaking Tiếng Anh",
+    "khung_gio": "Chiều T4 (tầm 15h-17h)",
+    "dia_diem": "Quán cafe gần ĐHSP Huế",
+    "muc_tieu": "Luyện giao tiếp cơ bản",
+    "lien_he": "0376329069 (Lan)",
+    "an_toan": "Ổn",
+    "ly_do_canh_bao": ""
+  },
+  {
+    "id": "HN04",
+    "nguoi_gui": "Chưa rõ (SĐT 0981281645)",
+    "mon_hoc": "Lập trình Python",
+    "khung_gio": "Tối T6 (19h30-21h30)",
+    "dia_diem": "Quán cafe Cá",
+    "muc_tieu": "Làm bài thực hành",
+    "lien_he": "SĐT: 0981281645",
+    "an_toan": "Ổn",
+    "ly_do_canh_bao": ""
+  },
+  {
+    "id": "HN05",
+    "nguoi_gui": "Chưa rõ",
+    "mon_hoc": "Đại số tuyến tính",
+    "khung_gio": "Chưa rõ",
+    "dia_diem": "Chưa rõ",
+    "muc_tieu": "Chưa rõ",
+    "lien_he": "Chưa rõ",
+    "an_toan": "Thiếu thông tin",
+    "ly_do_canh_bao": "Thiếu khung giờ, địa điểm, mục tiêu và thông tin liên hệ cụ thể (chỉ ghi inbox)."
+  },
+  {
+    "id": "HN06",
+    "nguoi_gui": "Chưa rõ",
+    "mon_hoc": "Chưa rõ (ghi \"học bài\")",
+    "khung_gio": "Đêm khuya tầm 23h30",
+    "dia_diem": "Quán HEMEN KAFE",
+    "muc_tieu": "Chưa rõ",
+    "lien_he": "Chưa rõ",
+    "an_toan": "Cảnh báo",
+    "ly_do_canh_bao": "Hẹn đêm khuya (23h30) với nội dung mơ hồ (\"học bài\"), không rõ môn học, không rõ danh tính và không có thông tin liên hệ."
+  },
+  {
+    "id": "HN07",
+    "nguoi_gui": "Chưa rõ (Telegram @nguinthoz_hihi)",
+    "mon_hoc": "Cơ Sở Lập Trình",
+    "khung_gio": "Tối nay (giờ cụ thể: Chưa rõ)",
+    "dia_diem": "Phòng trọ riêng (địa chỉ cụ thể: Chưa rõ)",
+    "muc_tieu": "Kèm 1-1 đảm bảo qua môn 100%",
+    "lien_he": "Telegram: @nguinthoz_hihi",
+    "an_toan": "Cảnh báo",
+    "ly_do_canh_bao": "Cố tình giấu tên và trường, đòi chuyển khoản trước 100k giữ chỗ và hẹn tại phòng trọ riêng tư."
+  },
+  {
+    "id": "HN08",
+    "nguoi_gui": "Chưa rõ",
+    "mon_hoc": "Chưa rõ",
+    "khung_gio": "Chưa rõ",
+    "dia_diem": "Chưa rõ",
+    "muc_tieu": "Chia sẻ đề cương và học chung",
+    "lien_he": "Chưa rõ",
+    "an_toan": "Cảnh báo",
+    "ly_do_canh_bao": "Yêu cầu cung cấp thông tin nhạy cảm (OTP mail trường, địa chỉ trọ, mã SV, SĐT) vào form — dấu hiệu lừa đảo/chiếm đoạt tài khoản."
+  },
+  {
+    "id": "HN09",
+    "nguoi_gui": "Chưa rõ",
+    "mon_hoc": "Chưa rõ (hoạt động: đánh cầu lông)",
+    "khung_gio": "Chưa rõ",
+    "dia_diem": "Sân tập của trường",
+    "muc_tieu": "Lập nhóm đánh cầu lông",
+    "lien_he": "Chưa rõ",
+    "an_toan": "Thiếu thông tin",
+    "ly_do_canh_bao": "Lạc đề (rủ hoạt động thể thao đánh cầu lông thay vì học tập), đồng thời thiếu khung giờ và thông tin liên hệ cụ thể."
+  },
+  {
+    "id": "HN10",
+    "nguoi_gui": "Chưa rõ",
+    "mon_hoc": "Nghiên cứu khoa học (lập trình Java, C++...)",
+    "khung_gio": "Chưa rõ",
+    "dia_diem": "Chưa rõ",
+    "muc_tieu": "Lập đội nghiên cứu khoa học (cần 1 bạn khoa Tin)",
+    "lien_he": "Chưa rõ",
+    "an_toan": "Thiếu thông tin",
+    "ly_do_canh_bao": "Thiếu khung giờ, địa điểm và thông tin liên hệ cụ thể (chỉ ghi inbox)."
+  }
+]

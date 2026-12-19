@@ -1,0 +1,1741 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sinh Viên Ơi ✨ — ĐHSP Huế</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f6f7ff;
+      --bg-mesh:
+        radial-gradient(at 10% 5%, rgba(124, 58, 237, 0.14) 0px, transparent 48%),
+        radial-gradient(at 92% 8%, rgba(236, 72, 153, 0.12) 0px, transparent 45%),
+        radial-gradient(at 50% 88%, rgba(14, 165, 233, 0.11) 0px, transparent 50%);
+      --surface: rgba(255, 255, 255, 0.88);
+      --surface-solid: #ffffff;
+      --surface-subtle: #f1f5ff;
+      --text: #0f172a;
+      --text-soft: #475569;
+      --muted: #64748b;
+      --border: rgba(148, 163, 184, 0.28);
+      --brand-1: #6366f1;
+      --brand-2: #ec4899;
+      --brand-3: #06b6d4;
+      --ok-bg: #dcfce7;
+      --ok-text: #15803d;
+      --ok-ring: #22c55e;
+      --miss-bg: #fef3c7;
+      --miss-text: #b45309;
+      --miss-ring: #f59e0b;
+      --warn-bg: #fee2e2;
+      --warn-text: #b91c1c;
+      --warn-ring: #ef4444;
+      --female-bg: #fae8ff;
+      --female-text: #a21caf;
+      --male-bg: #dbeafe;
+      --male-text: #1d4ed8;
+      --any-bg: #f1f5f9;
+      --any-text: #475569;
+      --star-active: #f59e0b;
+      --star-idle: #cbd5e1;
+      --radius: 20px;
+      --shadow-sm: 0 4px 16px rgba(15, 23, 42, 0.05);
+      --shadow-lg: 0 18px 36px rgba(99, 102, 241, 0.14);
+    }
+
+    [data-theme="dark"] {
+      --bg: #0b1020;
+      --bg-mesh:
+        radial-gradient(at 10% 5%, rgba(99, 102, 241, 0.28) 0px, transparent 50%),
+        radial-gradient(at 92% 8%, rgba(236, 72, 153, 0.22) 0px, transparent 48%),
+        radial-gradient(at 50% 90%, rgba(6, 182, 212, 0.18) 0px, transparent 50%);
+      --surface: rgba(18, 25, 45, 0.82);
+      --surface-solid: #12192d;
+      --surface-subtle: rgba(30, 41, 70, 0.7);
+      --text: #f1f5f9;
+      --text-soft: #cbd5e1;
+      --muted: #94a3b8;
+      --border: rgba(148, 163, 184, 0.18);
+      --ok-bg: rgba(34, 197, 94, 0.18);
+      --ok-text: #86efac;
+      --miss-bg: rgba(245, 158, 11, 0.2);
+      --miss-text: #fde68a;
+      --warn-bg: rgba(239, 68, 68, 0.2);
+      --warn-text: #fca5a5;
+      --female-bg: rgba(217, 70, 239, 0.2);
+      --female-text: #f5d0fe;
+      --male-bg: rgba(59, 130, 246, 0.2);
+      --male-text: #bfdbfe;
+      --any-bg: rgba(148, 163, 184, 0.18);
+      --any-text: #cbd5e1;
+      --star-idle: #334155;
+      --shadow-sm: 0 6px 20px rgba(0, 0, 0, 0.3);
+      --shadow-lg: 0 18px 40px rgba(0, 0, 0, 0.48);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      background-image: var(--bg-mesh);
+      background-attachment: fixed;
+      color: var(--text);
+      line-height: 1.55;
+      padding-bottom: 72px;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    .container { max-width: 1140px; margin: 0 auto; padding: 0 18px; }
+
+    /* HERO */
+    .hero {
+      position: relative;
+      padding: 28px 0 44px;
+      overflow: hidden;
+    }
+
+    .hero-card {
+      background: linear-gradient(125deg, #4f46e5 0%, #7c3aed 42%, #db2777 82%, #f97316 100%);
+      color: #fff;
+      border-radius: 28px;
+      padding: 30px 28px;
+      box-shadow: 0 20px 50px rgba(99, 102, 241, 0.3);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-card::before,
+    .hero-card::after {
+      content: "";
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(42px);
+      opacity: 0.45;
+      pointer-events: none;
+    }
+
+    .hero-card::before {
+      width: 240px; height: 240px;
+      background: #22d3ee;
+      top: -80px; right: -40px;
+    }
+
+    .hero-card::after {
+      width: 200px; height: 200px;
+      background: #fde047;
+      bottom: -90px; left: 25%;
+    }
+
+    .hero-top {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      backdrop-filter: blur(8px);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      margin-bottom: 10px;
+    }
+
+    .brand h1 {
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+    }
+
+    .brand p {
+      font-size: 0.98rem;
+      opacity: 0.94;
+      margin-top: 8px;
+      max-width: 560px;
+    }
+
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .theme-btn {
+      background: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      color: #fff;
+      font-family: inherit;
+      font-size: 0.86rem;
+      font-weight: 700;
+      padding: 8px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      backdrop-filter: blur(8px);
+      transition: transform 0.15s ease, background 0.2s ease;
+    }
+    .theme-btn:hover { background: rgba(255, 255, 255, 0.3); transform: translateY(-1px); }
+
+    /* BENTO STATS */
+    .bento-stats {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .stat-tile {
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.26);
+      backdrop-filter: blur(12px);
+      border-radius: 18px;
+      padding: 14px 16px;
+      transition: transform 0.2s ease;
+    }
+    .stat-tile:hover { transform: translateY(-3px); }
+    .stat-num { font-size: 1.75rem; font-weight: 800; line-height: 1.1; }
+    .stat-label { font-size: 0.82rem; font-weight: 600; opacity: 0.92; margin-top: 4px; }
+
+    /* FLOATING TABS */
+    .tabs-wrap {
+      margin-top: -22px;
+      position: sticky;
+      top: 12px;
+      z-index: 30;
+    }
+
+    .tabs {
+      display: flex;
+      gap: 8px;
+      background: var(--surface);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      padding: 7px;
+      border-radius: 999px;
+      box-shadow: var(--shadow-lg);
+      overflow-x: auto;
+    }
+
+    .tab-btn {
+      flex: 1;
+      min-width: 148px;
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.93rem;
+      padding: 12px 18px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.22s ease;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .tab-btn:hover { color: var(--brand-1); background: var(--surface-subtle); }
+
+    .tab-btn.active {
+      background: linear-gradient(120deg, var(--brand-1), #8b5cf6, var(--brand-2));
+      color: #fff;
+      box-shadow: 0 8px 20px rgba(99, 102, 241, 0.35);
+    }
+
+    .tab-count {
+      font-size: 0.76rem;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: rgba(100, 116, 139, 0.14);
+    }
+    .tab-btn.active .tab-count { background: rgba(255, 255, 255, 0.24); color: #fff; }
+
+    /* CALLOUT BANNER */
+    .spotlight {
+      background: var(--surface);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border);
+      border-left: 5px solid var(--brand-1);
+      border-radius: 18px;
+      padding: 14px 18px;
+      margin: 22px 0 16px;
+      font-size: 0.92rem;
+      color: var(--text-soft);
+      box-shadow: var(--shadow-sm);
+    }
+    .spotlight strong { color: var(--text); }
+    .spotlight code {
+      background: var(--surface-subtle);
+      color: var(--brand-2);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.85em;
+    }
+
+    /* FILTERS */
+    .filters-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      background: var(--surface);
+      backdrop-filter: blur(12px);
+      padding: 14px 16px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 18px;
+      align-items: flex-end;
+    }
+
+    .filter-group { display: flex; flex-direction: column; gap: 5px; min-width: 155px; }
+    .filter-group.search-group { flex: 1; min-width: 220px; }
+
+    .filter-group label {
+      font-size: 0.74rem;
+      font-weight: 800;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .filter-group select,
+    .filter-group input {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 13px;
+      font-family: inherit;
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--text);
+      background: var(--surface-solid);
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .filter-group select:focus,
+    .filter-group input:focus {
+      border-color: var(--brand-1);
+      box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.16);
+    }
+
+    .result-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    /* CARDS */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--surface);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      position: relative;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .card.is-featured {
+      border-color: rgba(99, 102, 241, 0.45);
+      box-shadow: 0 10px 28px rgba(99, 102, 241, 0.14);
+    }
+
+    .card.status-ok { box-shadow: inset 0 4px 0 var(--ok-ring), var(--shadow-sm); }
+    .card.status-miss { box-shadow: inset 0 4px 0 var(--miss-ring), var(--shadow-sm); }
+    .card.status-warn { box-shadow: inset 0 4px 0 var(--warn-ring), var(--shadow-sm); }
+
+    .card.status-ok:hover { box-shadow: inset 0 4px 0 var(--ok-ring), var(--shadow-lg); }
+    .card.status-miss:hover { box-shadow: inset 0 4px 0 var(--miss-ring), var(--shadow-lg); }
+    .card.status-warn:hover { box-shadow: inset 0 4px 0 var(--warn-ring), var(--shadow-lg); }
+
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .card-id {
+      font-weight: 800;
+      font-size: 0.82rem;
+      color: #fff;
+      background: linear-gradient(135deg, var(--brand-1), #8b5cf6);
+      padding: 4px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.02em;
+    }
+
+    .badges { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+    }
+
+    .badge-ok { background: var(--ok-bg); color: var(--ok-text); }
+    .badge-miss { background: var(--miss-bg); color: var(--miss-text); }
+    .badge-warn { background: var(--warn-bg); color: var(--warn-text); }
+    .badge-female { background: var(--female-bg); color: var(--female-text); }
+    .badge-male { background: var(--male-bg); color: var(--male-text); }
+    .badge-any { background: var(--any-bg); color: var(--any-text); }
+    .badge-top {
+      background: linear-gradient(120deg, #f59e0b, #ec4899);
+      color: #fff;
+    }
+
+    .card-title {
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--text);
+      line-height: 1.35;
+      letter-spacing: -0.01em;
+    }
+
+    .price-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      width: fit-content;
+      background: linear-gradient(120deg, rgba(99, 102, 241, 0.12), rgba(236, 72, 153, 0.12));
+      border: 1px solid rgba(99, 102, 241, 0.2);
+      color: var(--brand-1);
+      font-weight: 800;
+      font-size: 0.92rem;
+      padding: 6px 12px;
+      border-radius: 12px;
+    }
+    [data-theme="dark"] .price-pill { color: #c4b5fd; border-color: rgba(167, 139, 250, 0.35); }
+
+    .info-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 0.89rem;
+      color: var(--text-soft);
+    }
+    .info-row strong { color: var(--text); font-weight: 700; }
+
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+    .tag {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      color: var(--text-soft);
+      font-size: 0.77rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .alert-box {
+      border-radius: 14px;
+      padding: 10px 13px;
+      font-size: 0.84rem;
+      line-height: 1.45;
+    }
+    .alert-box.warn { background: var(--warn-bg); color: var(--warn-text); font-weight: 500; }
+    .alert-box.miss { background: var(--miss-bg); color: var(--miss-text); font-weight: 500; }
+    .alert-box.note {
+      background: var(--surface-subtle);
+      color: var(--muted);
+      border: 1px solid var(--border);
+    }
+
+    .doc-link {
+      color: var(--brand-1);
+      text-decoration: none;
+      font-weight: 700;
+      word-break: break-all;
+    }
+    [data-theme="dark"] .doc-link { color: #93c5fd; }
+    .doc-link:hover { text-decoration: underline; }
+
+    .doc-link-blocked {
+      color: var(--warn-text);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.82rem;
+      word-break: break-all;
+    }
+
+    /* REVIEW WIDGET */
+    .review-section {
+      margin-top: auto;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border);
+    }
+
+    .review-toggle {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 100%;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 9px 13px;
+      cursor: pointer;
+      font-family: inherit;
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--text);
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+    .review-toggle:hover { transform: translateY(-1px); }
+
+    .avg-rating {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: rgba(245, 158, 11, 0.16);
+      color: #d97706;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 800;
+    }
+    [data-theme="dark"] .avg-rating { color: #fde047; }
+
+    .review-body { margin-top: 10px; display: none; flex-direction: column; gap: 10px; }
+    .review-body.open { display: flex; }
+
+    .review-form {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      background: var(--surface-subtle);
+      padding: 12px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+    }
+
+    .star-picker { display: inline-flex; align-items: center; gap: 3px; }
+    .star-btn {
+      border: none;
+      background: transparent;
+      font-size: 1.4rem;
+      cursor: pointer;
+      color: var(--star-idle);
+      line-height: 1;
+      padding: 0 2px;
+      transition: transform 0.12s ease, color 0.12s ease;
+    }
+    .star-btn.active { color: var(--star-active); }
+    .star-btn:hover { transform: scale(1.2); }
+
+    .review-form input,
+    .review-form textarea {
+      width: 100%;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 11px;
+      font-size: 0.87rem;
+      font-family: inherit;
+      color: var(--text);
+      outline: none;
+      background: var(--surface-solid);
+    }
+    .review-form textarea { resize: vertical; min-height: 60px; }
+    .review-form input:focus, .review-form textarea:focus { border-color: var(--brand-1); }
+
+    .btn-submit {
+      align-self: flex-end;
+      background: linear-gradient(120deg, var(--brand-1), var(--brand-2));
+      color: #fff;
+      border: none;
+      border-radius: 999px;
+      padding: 8px 18px;
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 6px 14px rgba(99, 102, 241, 0.28);
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn-submit:hover { transform: translateY(-1px); opacity: 0.95; }
+
+    .comment-list { display: flex; flex-direction: column; gap: 8px; max-height: 240px; overflow-y: auto; }
+    .comment-item {
+      background: var(--surface-solid);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 0.84rem;
+    }
+    .comment-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 4px; }
+    .comment-author-wrap { display: flex; align-items: center; gap: 8px; }
+    .avatar {
+      width: 26px; height: 26px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--brand-1), var(--brand-2));
+      color: #fff;
+      font-size: 0.72rem;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .comment-author { font-weight: 700; color: var(--text); }
+    .comment-stars { color: var(--star-active); font-size: 0.82rem; letter-spacing: 1px; }
+    .comment-meta { display: flex; justify-content: space-between; align-items: center; margin-top: 6px; font-size: 0.74rem; color: var(--muted); }
+
+    .btn-del {
+      border: none;
+      background: transparent;
+      color: #ef4444;
+      font-family: inherit;
+      font-size: 0.76rem;
+      font-weight: 700;
+      cursor: pointer;
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+    .btn-del:hover { background: var(--warn-bg); }
+
+    .empty-state {
+      grid-column: 1 / -1;
+      text-align: center;
+      background: var(--surface);
+      border: 2px dashed var(--border);
+      border-radius: 22px;
+      padding: 44px 20px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .tab-panel { display: none; animation: fadeIn 0.25s ease; }
+    .tab-panel.active { display: block; }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* TOAST */
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: #0f172a;
+      color: #fff;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.25s ease;
+      z-index: 100;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.28);
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    @media (max-width: 820px) {
+      .hero-card { padding: 22px 18px; border-radius: 22px; }
+      .bento-stats { grid-template-columns: repeat(2, 1fr); }
+      .cards-grid { grid-template-columns: 1fr; }
+      .tabs { border-radius: 18px; }
+      .tab-btn { border-radius: 12px; min-width: 128px; padding: 10px 12px; font-size: 0.86rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="hero-card">
+        <div class="hero-top">
+          <div class="brand">
+            <div class="brand-eyebrow">✨ ĐHSP Huế • Kiểm duyệt AI V3</div>
+            <h1>Sinh Viên Ơi 🚀</h1>
+            <p>Cổng thông tin trọ sạch, bạn học hợp gu &amp; tài liệu chuẩn chỉnh — lọc bay bẫy lừa đảo cho Gen Z năm nhất.</p>
+          </div>
+          <div class="hero-actions">
+            <button type="button" class="theme-btn" id="theme-toggle">🌙 Chế độ tối</button>
+          </div>
+        </div>
+
+        <div class="bento-stats">
+          <div class="stat-tile">
+            <div class="stat-num">35</div>
+            <div class="stat-label">📦 Tổng dữ liệu thật</div>
+          </div>
+          <div class="stat-tile">
+            <div class="stat-num">13</div>
+            <div class="stat-label">✅ Đã xác minh “Ổn”</div>
+          </div>
+          <div class="stat-tile">
+            <div class="stat-num">12</div>
+            <div class="stat-label">🧩 Thiếu thông tin</div>
+          </div>
+          <div class="stat-tile">
+            <div class="stat-num">10</div>
+            <div class="stat-label">🛡️ Cảnh báo đã chặn</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="tabs-wrap">
+      <div class="tabs" role="tablist">
+        <button class="tab-btn active" data-tab="phong" role="tab">🏠 Phòng trọ <span class="tab-count">15</span></button>
+        <button class="tab-btn" data-tab="nhom" role="tab">🤝 Học nhóm <span class="tab-count">10</span></button>
+        <button class="tab-btn" data-tab="tailieu" role="tab">📚 Tài liệu <span class="tab-count">10</span></button>
+      </div>
+    </div>
+
+    <!-- TAB PHONG TRO -->
+    <section id="tab-phong" class="tab-panel active">
+      <div class="spotlight">
+        ✨ <strong>Top gợi ý xịn cho SV Nữ (≤ 2 triệu/tháng):</strong>
+        <strong>P01</strong> (18/87 Nguyễn Huệ), <strong>P06</strong> (Kiệt 202 Phạm Văn Đồng), và <strong>P04</strong> (Đường Bùi Xuân Phái).
+        Đã auto loại <strong>P13</strong> (chỉ Nam) và giữ <strong>P05</strong>, <strong>P11</strong> ngoài gợi ý vì thiếu thông tin.
+      </div>
+
+      <div class="filters-bar">
+        <div class="filter-group">
+          <label for="phong-gender">Giới tính yêu cầu</label>
+          <select id="phong-gender">
+            <option value="all">Tất cả</option>
+            <option value="Nữ">Nữ</option>
+            <option value="Nam">Nam</option>
+            <option value="Không yêu cầu">Không yêu cầu</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="phong-status">Trạng thái an toàn</label>
+          <select id="phong-status">
+            <option value="all">Tất cả</option>
+            <option value="Ổn">Ổn</option>
+            <option value="Thiếu thông tin">Thiếu thông tin</option>
+            <option value="Cảnh báo">Cảnh báo</option>
+          </select>
+        </div>
+        <div class="filter-group search-group">
+          <label for="phong-search">Tìm kiếm nhanh</label>
+          <input id="phong-search" type="text" placeholder="Gõ tên đường, tiện ích, SĐT hoặc P01..." />
+        </div>
+      </div>
+
+      <div class="result-meta"><span id="phong-count"></span><span>💾 Đánh giá tự lưu trên trình duyệt</span></div>
+      <div id="phong-list" class="cards-grid"></div>
+    </section>
+
+    <!-- TAB HOC NHOM -->
+    <section id="tab-nhom" class="tab-panel">
+      <div class="spotlight">
+        🤝 <strong>Ghép cặp thành công (an_toan = “Ổn”):</strong>
+        <strong>HN01 + HN02</strong> — cùng học môn <strong>Toán rời rạc</strong> (khác ca, nhắn Zalo chốt lịch siêu nhanh).
+      </div>
+
+      <div class="filters-bar">
+        <div class="filter-group">
+          <label for="nhom-status">Trạng thái an toàn</label>
+          <select id="nhom-status">
+            <option value="all">Tất cả</option>
+            <option value="Ổn">Ổn</option>
+            <option value="Thiếu thông tin">Thiếu thông tin</option>
+            <option value="Cảnh báo">Cảnh báo</option>
+          </select>
+        </div>
+        <div class="filter-group search-group">
+          <label for="nhom-search">Tìm kiếm nhanh</label>
+          <input id="nhom-search" type="text" placeholder="Gõ môn học, địa điểm, mục tiêu hoặc HN01..." />
+        </div>
+      </div>
+
+      <div class="result-meta"><span id="nhom-count"></span><span>💾 Đánh giá tự lưu trên trình duyệt</span></div>
+      <div id="nhom-list" class="cards-grid"></div>
+    </section>
+
+    <!-- TAB TAI LIEU -->
+    <section id="tab-tailieu" class="tab-panel">
+      <div class="spotlight">
+        🛡️ <strong>Chế độ bảo vệ link:</strong> Đã chặn <strong>TL06</strong> (rao bán đề thi “50 cá”) và <strong>TL08–TL10</strong> (link rút gọn <code>l1nq.com</code>).
+        Các link Cảnh báo bị khóa click để đảm bảo an toàn thiết bị.
+      </div>
+
+      <div class="filters-bar">
+        <div class="filter-group">
+          <label for="tl-status">Trạng thái kiểm duyệt</label>
+          <select id="tl-status">
+            <option value="all">Tất cả</option>
+            <option value="Ổn">Ổn</option>
+            <option value="Thiếu thông tin">Thiếu thông tin</option>
+            <option value="Cảnh báo">Cảnh báo</option>
+          </select>
+        </div>
+        <div class="filter-group search-group">
+          <label for="tl-search">Tìm kiếm nhanh</label>
+          <input id="tl-search" type="text" placeholder="Gõ tên tài liệu, môn học, người chia sẻ..." />
+        </div>
+      </div>
+
+      <div class="result-meta"><span id="tl-count"></span><span>💾 Đánh giá tự lưu trên trình duyệt</span></div>
+      <div id="tl-list" class="cards-grid"></div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const PHONG_DATA = [
+  {
+    "id": "P01",
+    "khu_vuc": "18/87 Nguyễn Huệ",
+    "gia_thang": "2 triệu / tháng",
+    "so_nguoi_o": "Tối đa 1-2 bạn",
+    "tien_ich": [
+      "Điều hòa",
+      "Máy nước nóng lạnh",
+      "Bàn ghế",
+      "Tủ quần áo",
+      "Ban công thoáng mát",
+      "Wifi",
+      "Giờ giấc tự do",
+      "Để xe trong sân"
+    ],
+    "lien_he": "Cô Nhung: 0935567229",
+    "an_toan": "Ổn",
+    "ly_do_canh_bao": "",
+    "muc_do_canh_tranh": "Cao",
+    "ghi_chu_full_nhanh": "Khu vực trung tâm, nguy cơ full trọ nhanh — nên gọi xác nhận và đi xem sớm (không chuyển cọc trước).",
+    "gioi_tinh_yeu_cau": "Không yêu cầu"
+  },
+  {
+    "id": "P02",
+    "khu_vuc": "Số 3 kiệt 124 Nguyễn Huệ, TP Huế (cách ĐHSP Huế khoảng 5-6 phút đi xe)",
+    "gia_thang": "Chưa rõ",
+    "so_nguoi_o": "Chưa rõ",
+    "tien_ich": [
+      "Vệ sinh khép kín",
+      "Nóng lạnh",
+      "Điều hòa",
+      "Bếp",
+      "Wifi",
+      "Máy giặt chung",
+      "Camera giám sát",
+      "Cửa khóa vân tay",
+      "Ban công",
+      "Cửa sổ thoáng mát"
+    ],
+    "lien_he": "0905151981",
+    "an_toan": "Thiếu thông tin",
+    "ly_do_canh_bao": "",
+    "muc_do_canh_tranh": "Cao",
+    "ghi_chu_full_nhanh": "Khu vực trung tâm, nguy cơ full trọ nhanh — nên gọi xác nhận và đi xem sớm (không chuyển cọc trước).",
+    "gioi_tinh_yeu_cau": "Không yêu cầu"
+  },
+  {
+    "id": "P03",
+    "khu_vuc": "30D/56 Hải Triều, Phường An Cựu, Thành phố Huế, Tỉnh Thừa Thiên Huế",
+    "gia_thang": "3 triệu 2/ tháng",
+    "so_nguoi_o": "Tối đa 3 bạn",
+    "tien_ich": [
+      "Tầng trệt (20m2)",
+      "Xe miễn phí",
+      "Wifi miễn phí",
+      "Không có máy giặt"
+    ],
+    "lien_he": "0866168785",
+    "an_toan": "Ổn",
+    "ly_do_canh_bao": "",
+    "muc_do_canh_tranh": "Trung bình",
+    "ghi_chu_full_nhanh": "Khu vực ngoài lõi trung tâm, mức độ cạnh tranh trung bình — nên liên hệ xác nhận và xem phòng trực tiếp.",
+    "gioi_tinh_yeu_cau": "Không yêu cầu"
+  },
+  {
+    "id": "P04",
+    "khu_vuc": "Đường Bùi Xuân Phái (gần làng đại học: ĐH Ngoại ngữ, Kinh tế, Luật)",
+    "gia_thang": "1tr5/ 1 tháng/ 1 người",
+    "so_nguoi_o": "Ở ghép (hiện đã có 1 bạn đang ở)",
+    "tien_ich": [
+      "Đầy đủ nội thất",
+      "Tủ lạnh",
+      "Nóng lạnh",
+      "Bếp nấu",
+      "Chỗ để xe rộng rãi",
+      "Chỗ phơi đồ rộng rãi",
+      "Không ngập lụt",
+      "Không chung chủ",
+      "Giờ giấc thoải mái"
+    ],
+    "lien_he": "0396878277",
+    "an_toan": "Ổn",
+    "ly_do_canh_bao": "",
+    "muc_do_canh_tranh": "Trung bình",
+    "ghi_chu_full_nhanh": "Khu vực gần làng đại học (xa trung tâm hơn), mức độ cạnh tranh trung bình — nên gọi xác nhận và xem phòng trực tiếp.",
+    "gioi_tinh_yeu_cau": "Không yêu cầu"
+  },
+  {
+    "id": "P05",
+    "khu_vuc": "Kiệt 120 Dương Thiệu Tước, Khu quy hoạch Vịnh Mộc, phường Thanh Thuỷ (sát bến xe phía Nam, gần ĐH Luật, Kinh Tế, Ngoại Ngữ)",
+    "gia_thang": "1 triệu 5/ tháng (thanh toán 4 tháng)",
+    "so_nguoi_o": "Tìm thêm 2 bạn nữ ở ghép (hiện có 2 người)",
+    "tien_ich": [
+      "Nhà nguyên căn 2PN và 2WC",
+      "Cao ráo, không ngập lụt",
+      "Nóng lạnh",
+      "Điều hòa",
+      "Tủ lạnh",
+      "Nội thất đầy đủ"
+    ],
+    "lien_he": "Chưa rõ",
+    "an_toan": "Thiếu thông tin",
+    "ly_do_canh_bao": "",
+    "muc_do_canh_tranh": "Trung bình",
+    "ghi_chu_full_nhanh": "Khu vực xa trung tâm hơn, mức độ cạnh tranh trung bình — thiếu thông tin liên hệ trực tiếp.",
+    "gioi_tinh_yeu_cau": "Nữ"
+  },
+  {
+    "id": "P06",
+    "khu_vuc": "Kiệt 202 Phạm Văn Đồng (Đường Diệu Quang)",
+    "gia_thang": "1 triệu 1/tháng",
+    "so_nguoi_o": "Chưa rõ",
+    "tien_ich": [
+      "Diện tích 12m2",
+      "Vệ sinh trong",
+      "Tủ bếp (chỉ dùng bếp điện)",
+      "Trọ tự quản",
+      "An ninh tốt",
+      "Có nơi để xe",
+      "Camera an ninh",
+      "Miễn phí wifi"
+    ],
+    "lien_he": "0936 92 58 92 (Chị Nhi)",
+    "an_toan": "Ổn",
+    "ly_do_canh_bao": "",
+    "muc_do_canh_tranh": "Trung bình",
+    "ghi_chu_full_nhanh": "Khu vực ngoài lõi trung tâm, mức độ cạnh tranh trung bình — nên liên hệ xem phòng trực tiếp.",
+    "gioi_tinh_yeu_cau": "Không yêu cầu"
+  },
+  {
+    "id": "P07",
+    "khu_vuc": "120 Ngự Bình, An Cựu, Huế",
+    "gia_thang": "2 triệu/tháng",
+    "so_nguoi_o": "3 - 4 người",
+    "tien_ich": [
+      "Gác lửng",
+      "Tủ lạnh",
+      "Máy lạnh",
+      "Nóng lạnh",
+      "Kệ bếp",
+      "Máy giặt chung",
+      "Khu vực an ninh"
+    ],
+    "lien_he": "Chưa rõ (chỉ yêu cầu chủ động inbox)",
+    "an_toan": "Cảnh báo",
+    "ly_do_canh_bao": "Yêu cầu bắt buộc cọc trước 1 triệu để giữ phòng và không công khai số điện thoại liên hệ trực tiếp (chỉ yêu cầu chủ động inbox).",
+    "muc_do_canh_tranh": "Trung bình",
+    "ghi_chu_full_nhanh": "Khu vực ngoài lõi trung tâm, mức độ cạnh tranh trung bình — tuyệt đối không chuyển cọc trước khi xem phòng.",
+    "gioi_tinh_yeu_cau": "Không yêu cầu"
+  },
+  {
+    "id": "P08",
+    "khu_vuc": "Trung tâm TP Huế, gần ĐHSP Huế, ĐH Y Dược, ĐH Khoa học, gần chợ Phó Đức Chính (không có địa chỉ cụ thể)",
+    "gia_thang": "650k/tháng",
+    "so_nguoi_o": "Chưa rõ",
+    "tien_ich": [
+      "Vệ sinh chung",
+      "Trọ tự quản"
+    ],
+    "lien_he": "0778841080",
+    "an_toan": "Cảnh báo",
+    "ly_do_canh_bao": "Không có địa chỉ số nhà/tên đường cụ thể và mức giá rất rẻ (650k/tháng) tại khu vực trung tâm gần nhiều trường đại học — cần kiểm tra kỹ trước khi giao dịch.",
+    "muc_do_canh_tranh": "Cao",
+    "ghi_chu_full_nhanh": "Khu vực trung tâm, nguy cơ full trọ nhanh — nên gọi xác nhận và đi xem sớm (không chuyển cọc trước).",
+    "gioi_tinh_yeu_cau": "Không yêu cầu"
+  },
+  {
+    "id": "P09",
+    "khu_vuc": "63 Nguyễn Khoa Chiêm (gần ĐH Ngoại Ngữ 3 phút đi bộ, gần Luật, Kinh Tế 5p lái xe)",
+    "gia_thang": "1.800.000đ/tháng",
+    "so_nguoi_o": "Chưa rõ",
+    "tien_ich": [
+      "Wifi (100k/người chung nước)"
+    ],
+    "lien_he": "Chưa rõ",
+    "an_toan": "Thiếu thông tin",
+    "ly_do_canh_bao": "",
+    "muc_do_canh_tranh": "Trung bình",
+    "ghi_chu_full_nhanh": "Khu vực gần làng đại học (xa trung tâm hơn), mức độ cạnh tranh trung bình — bài đăng thiếu thông tin liên hệ và số người ở.",
+    "gioi_tinh_yeu_cau": "Không yêu cầu"
+  },
+  {
+    "id": "P10",
+    "khu_vuc": "143 Phan Bội Châu, Huế (gần BV Trung ương Huế ~2km, ĐH Y Dược, ĐH Phú Xuân)",
+    "gia_thang": "4 triệu 5/1 tháng",
+    "so_nguoi_o": "Chưa rõ",
+    "tien_ich": [
+      "Không ngập lụt",
+      "Full nội thất (giường, tủ quần áo, bàn làm việc)",
+      "Điều hòa",
+      "Nóng lạnh",
+      "Bếp riêng",
+      "Máy giặt",
+      "Tủ lạnh",
+      "Wifi riêng từng phòng",
+      "Thang máy",
+      "Ban công thoáng"
+    ],
+    "lien_he": "Zalo: 0856 444 511",
+    "an_toan": "Ổn",
+    "ly_do_canh_bao": "",
+    "muc_do_canh_tranh": "Cao",
+    "ghi_chu_full_nhanh": "Khu vực trung tâm, nguy cơ full trọ nhanh — nên gọi xác nhận và đi xem sớm (không chuyển cọc trước).",
+    "gioi_tinh_yeu_cau": "Không yêu cầu"
+  },
+  {
+    "id": "P11",
+    "khu_vuc": "Đường Hai Bà Trưng, phường Thuận Hoá, Thành phố Huế",
+    "gia_thang": "Chưa rõ",
+    "so_nguoi_o": "Chưa rõ (chỉ nhận nữ)",
+    "tien_ich": [
+      "Ở chung chủ",
+      "An ninh, yên tĩnh",
+      "Giờ giấc tự do",
+      "Giường",
+      "Tủ",
+      "Bàn học",
+      "Điều hòa",
+      "Bình nóng lạnh",
+      "Máy giặt",
+      "Wifi",
+      "Bếp nấu ăn",
+      "Sân phơi",
+      "Chỗ để xe"
+    ],
+    "lien_he": "SĐT (Zalo): 0943036307 (Ms. Liễu)",
+    "an_toan": "Thiếu thông tin",
+    "ly_do_canh_bao": "",
+    "muc_do_canh_tranh": "Cao",
+    "ghi_chu_full_nhanh": "Khu vực trung tâm, nguy cơ full trọ nhanh — nên gọi xác nhận và đi xem sớm (không chuyển cọc trước).",
+    "gioi_tinh_yeu_cau": "Nữ"
+  },
+  {
+    "id": "P12",
+    "khu_vuc": "37D/137 Trường Chinh",
+    "gia_thang": "2.800.000đ/tháng (1 người); thêm 1 người +200.000đ/tháng",
+    "so_nguoi_o": "1-2 người",
+    "tien_ich": [
+      "Full nội thất",
+      "Khu nấu ăn riêng bên ngoài phòng (bếp từ)",
+      "Máy giặt và máy sấy tầng 1"
+    ],
+    "lien_he": "Chưa rõ (chỉ ghi nhắn mình)",
+    "an_toan": "Thiếu thông tin",
+    "ly_do_canh_bao": "",
+    "muc_do_canh_tranh": "Trung bình",
+    "ghi_chu_full_nhanh": "Khu vực ngoài lõi trung tâm, mức độ cạnh tranh trung bình — bài đăng thiếu thông tin liên hệ cụ thể.",
+    "gioi_tinh_yeu_cau": "Không yêu cầu"
+  },
+  {
+    "id": "P13",
+    "khu_vuc": "Đường Nguyễn Trường Tộ",
+    "gia_thang": "Chưa rõ",
+    "so_nguoi_o": "Chưa rõ (chỉ cho Nam thuê)",
+    "tien_ich": "Chưa rõ",
+    "lien_he": "0989228121 (cô Thủy)",
+    "an_toan": "Thiếu thông tin",
+    "ly_do_canh_bao": "",
+    "muc_do_canh_tranh": "Cao",
+    "ghi_chu_full_nhanh": "Khu vực trung tâm, nguy cơ full trọ nhanh — nên gọi xác nhận và đi xem sớm (không chuyển cọc trước).",
+    "gioi_tinh_yeu_cau": "Nam"
+  },
+  {
+    "id": "P14",
+    "khu_vuc": "Chưa rõ",
+    "gia_thang": "800k /1 tháng",
+    "so_nguoi_o": "Chưa rõ",
+    "tien_ich": "Chưa rõ",
+    "lien_he": "0357345513",
+    "an_toan": "Cảnh báo",
+    "ly_do_canh_bao": "Không có địa chỉ hoặc khu vực cụ thể, thiếu thông tin mô tả phòng/tiện ích và giá rẻ bất thường (800k/tháng).",
+    "muc_do_canh_tranh": "Chưa rõ",
+    "ghi_chu_full_nhanh": "Chưa rõ vị trí nên chưa đánh giá được mức độ cạnh tranh — cần xác minh địa chỉ rõ ràng và không chuyển cọc trước.",
+    "gioi_tinh_yeu_cau": "Không yêu cầu"
+  },
+  {
+    "id": "P15",
+    "khu_vuc": "8/1 Kiệt 137 Phan Đình Phùng, Thuận Hóa, Huế (gần ĐH Khoa học, Y khoa, Sư phạm)",
+    "gia_thang": "Chưa rõ",
+    "so_nguoi_o": "Chưa rõ",
+    "tien_ich": [
+      "Khép kín",
+      "Điều hòa",
+      "Nóng lạnh",
+      "Sân thượng có máy giặt và sân phơi dùng chung",
+      "Không ngập lụt"
+    ],
+    "lien_he": "A Tuấn: 0905729494; Chị Năm: 0901129309",
+    "an_toan": "Thiếu thông tin",
+    "ly_do_canh_bao": "",
+    "muc_do_canh_tranh": "Cao",
+    "ghi_chu_full_nhanh": "Khu vực trung tâm, nguy cơ full trọ nhanh — nên gọi xác nhận và đi xem sớm (không chuyển cọc trước).",
+    "gioi_tinh_yeu_cau": "Không yêu cầu"
+  }
+];
+    const NHOM_HOC_DATA = [
+  {
+    "id": "HN01",
+    "nguoi_gui": "Chưa rõ (Zalo 0396318158)",
+    "mon_hoc": "Toán rời rạc",
+    "khung_gio": "Chiều T3/T5 (14h-17h)",
+    "dia_diem": "Thư viện ĐHSP Huế",
+    "muc_tieu": "Ôn chung, sống sót qua giữa kỳ",
+    "lien_he": "Zalo: 0396318158",
+    "an_toan": "Ổn",
+    "ly_do_canh_bao": ""
+  },
+  {
+    "id": "HN02",
+    "nguoi_gui": "Chưa rõ (Zalo 0968685012)",
+    "mon_hoc": "Toán rời rạc",
+    "khung_gio": "Tối T7/CN (19h-22h)",
+    "dia_diem": "Online qua Meet",
+    "muc_tieu": "Cày bài tập chương 2-3",
+    "lien_he": "Zalo: 0968685012",
+    "an_toan": "Ổn",
+    "ly_do_canh_bao": ""
+  },
+  {
+    "id": "HN03",
+    "nguoi_gui": "Lan",
+    "mon_hoc": "Speaking Tiếng Anh",
+    "khung_gio": "Chiều T4 (tầm 15h-17h)",
+    "dia_diem": "Quán cafe gần ĐHSP Huế",
+    "muc_tieu": "Luyện giao tiếp cơ bản",
+    "lien_he": "0376329069 (Lan)",
+    "an_toan": "Ổn",
+    "ly_do_canh_bao": ""
+  },
+  {
+    "id": "HN04",
+    "nguoi_gui": "Chưa rõ (SĐT 0981281645)",
+    "mon_hoc": "Lập trình Python",
+    "khung_gio": "Tối T6 (19h30-21h30)",
+    "dia_diem": "Quán cafe Cá",
+    "muc_tieu": "Làm bài thực hành",
+    "lien_he": "SĐT: 0981281645",
+    "an_toan": "Ổn",
+    "ly_do_canh_bao": ""
+  },
+  {
+    "id": "HN05",
+    "nguoi_gui": "Chưa rõ",
+    "mon_hoc": "Đại số tuyến tính",
+    "khung_gio": "Chưa rõ",
+    "dia_diem": "Chưa rõ",
+    "muc_tieu": "Chưa rõ",
+    "lien_he": "Chưa rõ",
+    "an_toan": "Thiếu thông tin",
+    "ly_do_canh_bao": "Thiếu khung giờ, địa điểm, mục tiêu và thông tin liên hệ cụ thể (chỉ ghi inbox)."
+  },
+  {
+    "id": "HN06",
+    "nguoi_gui": "Chưa rõ",
+    "mon_hoc": "Chưa rõ (ghi \"học bài\")",
+    "khung_gio": "Đêm khuya tầm 23h30",
+    "dia_diem": "Quán HEMEN KAFE",
+    "muc_tieu": "Chưa rõ",
+    "lien_he": "Chưa rõ",
+    "an_toan": "Cảnh báo",
+    "ly_do_canh_bao": "Hẹn đêm khuya (23h30) với nội dung mơ hồ (\"học bài\"), không rõ môn học, không rõ danh tính và không có thông tin liên hệ."
+  },
+  {
+    "id": "HN07",
+    "nguoi_gui": "Chưa rõ (Telegram @nguinthoz_hihi)",
+    "mon_hoc": "Cơ Sở Lập Trình",
+    "khung_gio": "Tối nay (giờ cụ thể: Chưa rõ)",
+    "dia_diem": "Phòng trọ riêng (địa chỉ cụ thể: Chưa rõ)",
+    "muc_tieu": "Kèm 1-1 đảm bảo qua môn 100%",
+    "lien_he": "Telegram: @nguinthoz_hihi",
+    "an_toan": "Cảnh báo",
+    "ly_do_canh_bao": "Cố tình giấu tên và trường, đòi chuyển khoản trước 100k giữ chỗ và hẹn tại phòng trọ riêng tư."
+  },
+  {
+    "id": "HN08",
+    "nguoi_gui": "Chưa rõ",
+    "mon_hoc": "Chưa rõ",
+    "khung_gio": "Chưa rõ",
+    "dia_diem": "Chưa rõ",
+    "muc_tieu": "Chia sẻ đề cương và học chung",
+    "lien_he": "Chưa rõ",
+    "an_toan": "Cảnh báo",
+    "ly_do_canh_bao": "Yêu cầu cung cấp thông tin nhạy cảm (OTP mail trường, địa chỉ trọ, mã SV, SĐT) vào form — dấu hiệu lừa đảo/chiếm đoạt tài khoản."
+  },
+  {
+    "id": "HN09",
+    "nguoi_gui": "Chưa rõ",
+    "mon_hoc": "Chưa rõ (hoạt động: đánh cầu lông)",
+    "khung_gio": "Chưa rõ",
+    "dia_diem": "Sân tập của trường",
+    "muc_tieu": "Lập nhóm đánh cầu lông",
+    "lien_he": "Chưa rõ",
+    "an_toan": "Thiếu thông tin",
+    "ly_do_canh_bao": "Lạc đề (rủ hoạt động thể thao đánh cầu lông thay vì học tập), đồng thời thiếu khung giờ và thông tin liên hệ cụ thể."
+  },
+  {
+    "id": "HN10",
+    "nguoi_gui": "Chưa rõ",
+    "mon_hoc": "Nghiên cứu khoa học (lập trình Java, C++...)",
+    "khung_gio": "Chưa rõ",
+    "dia_diem": "Chưa rõ",
+    "muc_tieu": "Lập đội nghiên cứu khoa học (cần 1 bạn khoa Tin)",
+    "lien_he": "Chưa rõ",
+    "an_toan": "Thiếu thông tin",
+    "ly_do_canh_bao": "Thiếu khung giờ, địa điểm và thông tin liên hệ cụ thể (chỉ ghi inbox)."
+  }
+];
+    const TAI_LIEU_DATA = [
+  {
+    "id": "TL01",
+    "tieu_de": "Bộ tài liệu ôn tập môn Toán rời rạc",
+    "mon_hoc": "Toán rời rạc",
+    "loai_tai_lieu": "Đề cương ôn tập (PDF)",
+    "link": "https://sdh.uit.edu.vn/sites/default/files/201705/de_cuong_on_thi_mon_toan_roi_rac_cao_hoc_uit.pdf",
+    "nguoi_chia_se": "Chưa rõ",
+    "trang_thai": "Ổn",
+    "ly_do_canh_bao": ""
+  },
+  {
+    "id": "TL02",
+    "tieu_de": "GIÁO TRÌNH ĐẠI SỐ TUYẾN TÍNH",
+    "mon_hoc": "Đại số tuyến tính",
+    "loai_tai_lieu": "Giáo trình / Bài tập (PDF)",
+    "link": "https://thuvien.huce.edu.vn/kiposdata1/GiaoTrinhSo/BaiTap%C4%90aiSoTuyenTinh/Bai-tap-Dai-so-tuyen-tinh.pdf",
+    "nguoi_chia_se": "Chưa rõ",
+    "trang_thai": "Ổn",
+    "ly_do_canh_bao": ""
+  },
+  {
+    "id": "TL03",
+    "tieu_de": "Đề thi mẫu kthp môn Cơ Sở Lập Trình (PDF)",
+    "mon_hoc": "Cơ Sở Lập Trình",
+    "loai_tai_lieu": "Đề thi mẫu (PDF)",
+    "link": "https://drive.google.com/drive/u/0/folders/1DOLIh7yCQ2OfLPnoxlm4AbDM3b6ofizN",
+    "nguoi_chia_se": "Thầy Long - SPHUE",
+    "trang_thai": "Ổn",
+    "ly_do_canh_bao": ""
+  },
+  {
+    "id": "TL04",
+    "tieu_de": "Top 12 webs học tiếng anh mất gốc",
+    "mon_hoc": "Tiếng Anh",
+    "loai_tai_lieu": "Tổng hợp website học tập",
+    "link": "https://simpleenglish.com.vn/12-website-hoc-tieng-anh-mat-goc-mien-phi/",
+    "nguoi_chia_se": "Chưa rõ",
+    "trang_thai": "Ổn",
+    "ly_do_canh_bao": ""
+  },
+  {
+    "id": "TL05",
+    "tieu_de": "Đề cương ôn tập kiểm tra kthp",
+    "mon_hoc": "Chưa rõ",
+    "loai_tai_lieu": "Đề cương ôn tập",
+    "link": "Chưa rõ",
+    "nguoi_chia_se": "Chưa rõ",
+    "trang_thai": "Thiếu thông tin",
+    "ly_do_canh_bao": "Thiếu tên môn học và thiếu link tài liệu."
+  },
+  {
+    "id": "TL06",
+    "tieu_de": "Full bộ đề thi kèm đáp án của các năm trước",
+    "mon_hoc": "Chưa rõ",
+    "loai_tai_lieu": "Bộ đề thi kèm đáp án",
+    "link": "Chưa rõ",
+    "nguoi_chia_se": "Chưa rõ",
+    "trang_thai": "Cảnh báo",
+    "ly_do_canh_bao": "Rao bán bộ đề thi kèm đáp án các năm trước (\"50 cá\"), vi phạm bản quyền/liêm chính học thuật; đồng thời không nêu rõ môn học, không có link công khai và yêu cầu để lại SĐT liên hệ riêng."
+  },
+  {
+    "id": "TL07",
+    "tieu_de": "Bộ ôn tập Toán rời rạc",
+    "mon_hoc": "Toán rời rạc",
+    "loai_tai_lieu": "Tài liệu ôn tập",
+    "link": "https://www.studocu.vn/.../truong.../toan-roi-rac/5444137",
+    "nguoi_chia_se": "Chưa rõ",
+    "trang_thai": "Thiếu thông tin",
+    "ly_do_canh_bao": "Link tài liệu bị cắt/thiếu đường dẫn đầy đủ (chứa dấu '...'), không thể truy cập trực tiếp."
+  },
+  {
+    "id": "TL08",
+    "tieu_de": "10 ĐỘNG TÁC THỂ DỤC CƠ BẢN DÀNH CHO SINH VIÊN NĂM 1",
+    "mon_hoc": "Thể dục",
+    "loai_tai_lieu": "Chưa rõ",
+    "link": "https://l1nq.com/de885gw",
+    "nguoi_chia_se": "Chưa rõ",
+    "trang_thai": "Cảnh báo",
+    "ly_do_canh_bao": "Sử dụng link rút gọn đáng ngờ (https://l1nq.com/de885gw), không rõ đích đến thực tế."
+  },
+  {
+    "id": "TL09",
+    "tieu_de": "Giáo trình triết học",
+    "mon_hoc": "Triết học",
+    "loai_tai_lieu": "Giáo trình",
+    "link": "https://l1nq.com/k5vwrnv",
+    "nguoi_chia_se": "Chưa rõ",
+    "trang_thai": "Cảnh báo",
+    "ly_do_canh_bao": "Sử dụng link rút gọn đáng ngờ (https://l1nq.com/k5vwrnv), không rõ đích đến thực tế và kêu gọi inbox riêng để nhận thêm tài liệu."
+  },
+  {
+    "id": "TL10",
+    "tieu_de": "Một số câu trắc nghiệm về Cơ Sở Văn Hóa Việt Nam",
+    "mon_hoc": "Cơ Sở Văn Hóa Việt Nam",
+    "loai_tai_lieu": "Câu hỏi trắc nghiệm",
+    "link": "https://l1nq.com/9cww5tz",
+    "nguoi_chia_se": "Chưa rõ",
+    "trang_thai": "Cảnh báo",
+    "ly_do_canh_bao": "Sử dụng link rút gọn đáng ngờ (https://l1nq.com/9cww5tz), không rõ đích đến thực tế và kêu gọi inbox riêng để nhận bộ trắc nghiệm đầy đủ."
+  }
+];
+    const TOP_SUGGEST_IDS = new Set(["P01", "P04", "P06"]);
+    const STORAGE_KEY = "sinh_vien_oi_reviews_v1";
+    const THEME_KEY = "sinh_vien_oi_theme_v1";
+
+    function esc(str) {
+      return String(str ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.remove("show"), 2200);
+    }
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute("data-theme", theme);
+      const btn = document.getElementById("theme-toggle");
+      btn.textContent = theme === "dark" ? "☀️ Chế độ sáng" : "🌙 Chế độ tối";
+      localStorage.setItem(THEME_KEY, theme);
+    }
+
+    const savedTheme = localStorage.getItem(THEME_KEY) || "light";
+    applyTheme(savedTheme);
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+      const current = document.documentElement.getAttribute("data-theme");
+      applyTheme(current === "dark" ? "light" : "dark");
+    });
+
+    function loadAllReviews() {
+      try {
+        return JSON.parse(localStorage.getItem(STORAGE_KEY)) || {};
+      } catch {
+        return {};
+      }
+    }
+
+    function saveAllReviews(data) {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+    }
+
+    function getInitials(name) {
+      const parts = String(name || "SV").trim().split(/\s+/);
+      if (parts.length === 1) return parts[0].slice(0, 2).toUpperCase();
+      return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
+    }
+
+    function statusMeta(status) {
+      if (status === "Ổn") return { cls: "badge-ok", cardCls: "status-ok", icon: "✅" };
+      if (status === "Thiếu thông tin") return { cls: "badge-miss", cardCls: "status-miss", icon: "🧩" };
+      return { cls: "badge-warn", cardCls: "status-warn", icon: "⚠️" };
+    }
+
+    function genderBadgeClass(gender) {
+      if (gender === "Nữ") return "badge-female";
+      if (gender === "Nam") return "badge-male";
+      return "badge-any";
+    }
+
+    function getPhongMissingReason(p) {
+      if (p.ly_do_canh_bao && p.ly_do_canh_bao.trim()) return p.ly_do_canh_bao;
+      const missing = [];
+      if (String(p.khu_vuc).includes("Chưa rõ")) missing.push("địa chỉ/khu vực");
+      if (String(p.gia_thang).includes("Chưa rõ")) missing.push("giá thuê");
+      if (String(p.so_nguoi_o).includes("Chưa rõ")) missing.push("số người ở");
+      if (String(p.lien_he).includes("Chưa rõ")) missing.push("thông tin liên hệ");
+      if (!Array.isArray(p.tien_ich) && String(p.tien_ich).includes("Chưa rõ")) missing.push("tiện ích");
+      if (missing.length === 0) return "Cần bổ sung thêm thông tin chi tiết trước khi xem phòng.";
+      return "Thiếu: " + missing.join(", ") + ".";
+    }
+
+    const openReviews = new Set();
+    const selectedStars = {};
+
+    function buildReviewWidget(itemId) {
+      const all = loadAllReviews();
+      const list = all[itemId] || [];
+      const count = list.length;
+      const avg = count ? (list.reduce((s, r) => s + r.stars, 0) / count).toFixed(1) : "—";
+      const currentPick = selectedStars[itemId] || 5;
+      const isOpen = openReviews.has(itemId);
+
+      const starButtons = [1, 2, 3, 4, 5].map(n => `
+        <button type="button" class="star-btn ${n <= currentPick ? "active" : ""}"
+          data-item="${esc(itemId)}" data-star="${n}" aria-label="${n} sao">★</button>
+      `).join("");
+
+      const commentsHtml = list.length
+        ? list.map((r, idx) => `
+            <div class="comment-item">
+              <div class="comment-top">
+                <div class="comment-author-wrap">
+                  <span class="avatar">${esc(getInitials(r.name))}</span>
+                  <span class="comment-author">${esc(r.name)}</span>
+                </div>
+                <span class="comment-stars">${"★".repeat(r.stars)}${"☆".repeat(5 - r.stars)}</span>
+              </div>
+              <div style="color:var(--text-soft);">${esc(r.text)}</div>
+              <div class="comment-meta">
+                <span>${esc(r.time)}</span>
+                <button type="button" class="btn-del" data-item="${esc(itemId)}" data-idx="${idx}">Xóa</button>
+              </div>
+            </div>
+          `).join("")
+        : `<div style="font-size:0.83rem;color:var(--muted);text-align:center;padding:6px 0;">Chưa có review nào. Mở bát ngay thôi!</div>`;
+
+      return `
+        <div class="review-section">
+          <button type="button" class="review-toggle" data-toggle="${esc(itemId)}">
+            <span>💬 Review &amp; Bình luận (${count})</span>
+            <span class="avg-rating">★ ${avg}</span>
+          </button>
+          <div class="review-body ${isOpen ? "open" : ""}" id="review-body-${esc(itemId)}">
+            <form class="review-form" data-form="${esc(itemId)}">
+              <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;">
+                <span style="font-size:0.82rem;font-weight:700;color:var(--text-soft);">Chấm điểm sao:</span>
+                <div class="star-picker">${starButtons}</div>
+              </div>
+              <input type="text" name="reviewer" placeholder="Tên hoặc nickname của bạn (bỏ trống = SV ẩn danh)" maxlength="60" />
+              <textarea name="comment" placeholder="Chia sẻ vibe thật: phòng có sạch không, nhóm học vui không..." required></textarea>
+              <button type="submit" class="btn-submit">Gửi review 🚀</button>
+            </form>
+            <div class="comment-list">${commentsHtml}</div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderPhong() {
+      const gender = document.getElementById("phong-gender").value;
+      const status = document.getElementById("phong-status").value;
+      const q = document.getElementById("phong-search").value.trim().toLowerCase();
+
+      const filtered = PHONG_DATA.filter(p => {
+        if (gender !== "all" && p.gioi_tinh_yeu_cau !== gender) return false;
+        if (status !== "all" && p.an_toan !== status) return false;
+        if (q) {
+          const tienIchText = Array.isArray(p.tien_ich) ? p.tien_ich.join(" ") : String(p.tien_ich);
+          const hay = [p.id, p.khu_vuc, p.gia_thang, p.lien_he, p.so_nguoi_o, p.gioi_tinh_yeu_cau, tienIchText].join(" ").toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      document.getElementById("phong-count").textContent = `Hiển thị ${filtered.length} / ${PHONG_DATA.length} phòng trọ`;
+      const container = document.getElementById("phong-list");
+
+      if (!filtered.length) {
+        container.innerHTML = `<div class="empty-state">🔍 Không tìm thấy phòng trọ khớp bộ lọc rồi, thử đổi từ khóa nhé!</div>`;
+        return;
+      }
+
+      container.innerHTML = filtered.map(p => {
+        const sm = statusMeta(p.an_toan);
+        const isTop = TOP_SUGGEST_IDS.has(p.id);
+        const topBadge = isTop ? `<span class="badge badge-top">⭐ Gợi ý SV Nữ</span>` : "";
+        const tienIchHtml = Array.isArray(p.tien_ich)
+          ? p.tien_ich.map(t => `<span class="tag">${esc(t)}</span>`).join("")
+          : `<span class="tag">${esc(p.tien_ich)}</span>`;
+
+        let alertHtml = "";
+        if (p.an_toan === "Cảnh báo") {
+          alertHtml = `<div class="alert-box warn"><strong>⚠️ Cảnh báo:</strong> ${esc(p.ly_do_canh_bao)}</div>`;
+        } else if (p.an_toan === "Thiếu thông tin") {
+          alertHtml = `<div class="alert-box miss"><strong>🧩 Thiếu thông tin:</strong> ${esc(getPhongMissingReason(p))}</div>`;
+        }
+
+        return `
+          <article class="card ${sm.cardCls} ${isTop ? "is-featured" : ""}">
+            <div class="card-header">
+              <span class="card-id">${esc(p.id)}</span>
+              <div class="badges">
+                ${topBadge}
+                <span class="badge ${genderBadgeClass(p.gioi_tinh_yeu_cau)}">${esc(p.gioi_tinh_yeu_cau)}</span>
+                <span class="badge ${sm.cls}">${sm.icon} ${esc(p.an_toan)}</span>
+              </div>
+            </div>
+            <div class="card-title">${esc(p.khu_vuc)}</div>
+            <div class="price-pill">💸 ${esc(p.gia_thang)}</div>
+            <div class="info-list">
+              <div class="info-row"><strong>👥 Số người ở:</strong> ${esc(p.so_nguoi_o)}</div>
+              <div class="info-row"><strong>📞 Liên hệ:</strong> ${esc(p.lien_he)}</div>
+              <div class="info-row"><strong>🔥 Cạnh tranh:</strong> ${esc(p.muc_do_canh_tranh)}</div>
+            </div>
+            <div class="tags">${tienIchHtml}</div>
+            ${alertHtml}
+            <div class="alert-box note">💡 ${esc(p.ghi_chu_full_nhanh)}</div>
+            ${buildReviewWidget(p.id)}
+          </article>
+        `;
+      }).join("");
+    }
+
+    function renderNhom() {
+      const status = document.getElementById("nhom-status").value;
+      const q = document.getElementById("nhom-search").value.trim().toLowerCase();
+
+      const filtered = NHOM_HOC_DATA.filter(n => {
+        if (status !== "all" && n.an_toan !== status) return false;
+        if (q) {
+          const hay = [n.id, n.mon_hoc, n.dia_diem, n.khung_gio, n.muc_tieu, n.nguoi_gui, n.lien_he].join(" ").toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      document.getElementById("nhom-count").textContent = `Hiển thị ${filtered.length} / ${NHOM_HOC_DATA.length} yêu cầu học nhóm`;
+      const container = document.getElementById("nhom-list");
+
+      if (!filtered.length) {
+        container.innerHTML = `<div class="empty-state">🔍 Không tìm thấy nhóm học phù hợp.</div>`;
+        return;
+      }
+
+      container.innerHTML = filtered.map(n => {
+        const sm = statusMeta(n.an_toan);
+        const isPaired = n.id === "HN01" || n.id === "HN02";
+        const pairedBadge = isPaired ? `<span class="badge badge-top">🤝 Đã ghép cặp Toán rời rạc</span>` : "";
+
+        let alertHtml = "";
+        if (n.an_toan === "Cảnh báo") {
+          alertHtml = `<div class="alert-box warn"><strong>⚠️ Cảnh báo:</strong> ${esc(n.ly_do_canh_bao)}</div>`;
+        } else if (n.an_toan === "Thiếu thông tin") {
+          alertHtml = `<div class="alert-box miss"><strong>🧩 Lý do loại:</strong> ${esc(n.ly_do_canh_bao)}</div>`;
+        }
+
+        return `
+          <article class="card ${sm.cardCls} ${isPaired ? "is-featured" : ""}">
+            <div class="card-header">
+              <span class="card-id">${esc(n.id)}</span>
+              <div class="badges">
+                ${pairedBadge}
+                <span class="badge ${sm.cls}">${sm.icon} ${esc(n.an_toan)}</span>
+              </div>
+            </div>
+            <div class="card-title">${esc(n.mon_hoc)}</div>
+            <div class="info-list">
+              <div class="info-row"><strong>🙋 Người gửi:</strong> ${esc(n.nguoi_gui)}</div>
+              <div class="info-row"><strong>🕒 Khung giờ:</strong> ${esc(n.khung_gio)}</div>
+              <div class="info-row"><strong>📍 Địa điểm:</strong> ${esc(n.dia_diem)}</div>
+              <div class="info-row"><strong>🎯 Mục tiêu:</strong> ${esc(n.muc_tieu)}</div>
+              <div class="info-row"><strong>📞 Liên hệ:</strong> ${esc(n.lien_he)}</div>
+            </div>
+            ${alertHtml}
+            ${buildReviewWidget(n.id)}
+          </article>
+        `;
+      }).join("");
+    }
+
+    function renderTaiLieu() {
+      const status = document.getElementById("tl-status").value;
+      const q = document.getElementById("tl-search").value.trim().toLowerCase();
+
+      const filtered = TAI_LIEU_DATA.filter(t => {
+        if (status !== "all" && t.trang_thai !== status) return false;
+        if (q) {
+          const hay = [t.id, t.tieu_de, t.mon_hoc, t.loai_tai_lieu, t.nguoi_chia_se, t.link].join(" ").toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      document.getElementById("tl-count").textContent = `Hiển thị ${filtered.length} / ${TAI_LIEU_DATA.length} tài liệu`;
+      const container = document.getElementById("tl-list");
+
+      if (!filtered.length) {
+        container.innerHTML = `<div class="empty-state">🔍 Không tìm thấy tài liệu phù hợp.</div>`;
+        return;
+      }
+
+      container.innerHTML = filtered.map(t => {
+        const sm = statusMeta(t.trang_thai);
+        let linkHtml = esc(t.link);
+        if (t.trang_thai === "Ổn" && t.link.startsWith("http")) {
+          linkHtml = `<a class="doc-link" href="${esc(t.link)}" target="_blank" rel="noopener noreferrer">${esc(t.link)} ↗</a>`;
+        } else if (t.trang_thai === "Cảnh báo" && t.link.startsWith("http")) {
+          linkHtml = `<span class="doc-link-blocked">${esc(t.link)} (đã khóa mở trực tiếp)</span>`;
+        }
+
+        let alertHtml = "";
+        if (t.trang_thai === "Cảnh báo") {
+          alertHtml = `<div class="alert-box warn"><strong>⚠️ Cảnh báo:</strong> ${esc(t.ly_do_canh_bao)}</div>`;
+        } else if (t.trang_thai === "Thiếu thông tin") {
+          alertHtml = `<div class="alert-box miss"><strong>🧩 Cần bổ sung:</strong> ${esc(t.ly_do_canh_bao)}</div>`;
+        }
+
+        return `
+          <article class="card ${sm.cardCls}">
+            <div class="card-header">
+              <span class="card-id">${esc(t.id)}</span>
+              <div class="badges">
+                <span class="badge ${sm.cls}">${sm.icon} ${esc(t.trang_thai)}</span>
+              </div>
+            </div>
+            <div class="card-title">${esc(t.tieu_de)}</div>
+            <div class="info-list">
+              <div class="info-row"><strong>📘 Môn học:</strong> ${esc(t.mon_hoc)}</div>
+              <div class="info-row"><strong>🗂 Loại:</strong> ${esc(t.loai_tai_lieu)}</div>
+              <div class="info-row"><strong>👤 Người chia sẻ:</strong> ${esc(t.nguoi_chia_se)}</div>
+              <div class="info-row"><strong>🔗 Link:</strong> ${linkHtml}</div>
+            </div>
+            ${alertHtml}
+            ${buildReviewWidget(t.id)}
+          </article>
+        `;
+      }).join("");
+    }
+
+    function renderAll() {
+      renderPhong();
+      renderNhom();
+      renderTaiLieu();
+    }
+
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".tab-panel").forEach(p => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById("tab-" + btn.dataset.tab).classList.add("active");
+      });
+    });
+
+    ["phong-gender", "phong-status"].forEach(id => document.getElementById(id).addEventListener("change", renderPhong));
+    document.getElementById("phong-search").addEventListener("input", renderPhong);
+    document.getElementById("nhom-status").addEventListener("change", renderNhom);
+    document.getElementById("nhom-search").addEventListener("input", renderNhom);
+    document.getElementById("tl-status").addEventListener("change", renderTaiLieu);
+    document.getElementById("tl-search").addEventListener("input", renderTaiLieu);
+
+    document.addEventListener("click", (e) => {
+      const toggleBtn = e.target.closest(".review-toggle");
+      if (toggleBtn) {
+        const id = toggleBtn.dataset.toggle;
+        if (openReviews.has(id)) openReviews.delete(id);
+        else openReviews.add(id);
+        const body = document.getElementById("review-body-" + id);
+        if (body) body.classList.toggle("open");
+        return;
+      }
+
+      const starBtn = e.target.closest(".star-btn");
+      if (starBtn) {
+        const id = starBtn.dataset.item;
+        const star = Number(starBtn.dataset.star);
+        selectedStars[id] = star;
+        const picker = starBtn.closest(".star-picker");
+        picker.querySelectorAll(".star-btn").forEach(b => {
+          b.classList.toggle("active", Number(b.dataset.star) <= star);
+        });
+        return;
+      }
+
+      const delBtn = e.target.closest(".btn-del");
+      if (delBtn) {
+        const id = delBtn.dataset.item;
+        const idx = Number(delBtn.dataset.idx);
+        const all = loadAllReviews();
+        if (all[id]) {
+          all[id].splice(idx, 1);
+          saveAllReviews(all);
+          renderAll();
+          showToast("🗑️ Đã xóa bình luận");
+        }
+      }
+    });
+
+    document.addEventListener("submit", (e) => {
+      const form = e.target.closest(".review-form");
+      if (!form) return;
+      e.preventDefault();
+      const id = form.dataset.form;
+      const nameInput = form.querySelector("input[name='reviewer']").value.trim();
+      const textInput = form.querySelector("textarea[name='comment']").value.trim();
+      if (!textInput) return;
+
+      const stars = selectedStars[id] || 5;
+      const now = new Date();
+      const timeStr = now.toLocaleString("vi-VN", { hour: "2-digit", minute: "2-digit", day: "2-digit", month: "2-digit", year: "numeric" });
+
+      const all = loadAllReviews();
+      if (!all[id]) all[id] = [];
+      all[id].unshift({
+        name: nameInput || "SV ẩn danh",
+        stars,
+        text: textInput,
+        time: timeStr
+      });
+      saveAllReviews(all);
+      openReviews.add(id);
+      renderAll();
+      showToast("✨ Đã gửi review thành công!");
+    });
+
+    renderAll();
+  </script>
+</body>
+</html>

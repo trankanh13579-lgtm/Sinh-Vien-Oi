@@ -1,0 +1,102 @@
+[
+  {
+    "id": "TL01",
+    "tieu_de": "Bộ tài liệu ôn tập môn Toán rời rạc",
+    "mon_hoc": "Toán rời rạc",
+    "loai_tai_lieu": "Đề cương ôn tập (PDF)",
+    "link": "https://sdh.uit.edu.vn/sites/default/files/201705/de_cuong_on_thi_mon_toan_roi_rac_cao_hoc_uit.pdf",
+    "nguoi_chia_se": "Chưa rõ",
+    "trang_thai": "Ổn",
+    "ly_do_canh_bao": ""
+  },
+  {
+    "id": "TL02",
+    "tieu_de": "GIÁO TRÌNH ĐẠI SỐ TUYẾN TÍNH",
+    "mon_hoc": "Đại số tuyến tính",
+    "loai_tai_lieu": "Giáo trình / Bài tập (PDF)",
+    "link": "https://thuvien.huce.edu.vn/kiposdata1/GiaoTrinhSo/BaiTap%C4%90aiSoTuyenTinh/Bai-tap-Dai-so-tuyen-tinh.pdf",
+    "nguoi_chia_se": "Chưa rõ",
+    "trang_thai": "Ổn",
+    "ly_do_canh_bao": ""
+  },
+  {
+    "id": "TL03",
+    "tieu_de": "Đề thi mẫu kthp môn Cơ Sở Lập Trình (PDF)",
+    "mon_hoc": "Cơ Sở Lập Trình",
+    "loai_tai_lieu": "Đề thi mẫu (PDF)",
+    "link": "https://drive.google.com/drive/u/0/folders/1DOLIh7yCQ2OfLPnoxlm4AbDM3b6ofizN",
+    "nguoi_chia_se": "Thầy Long - SPHUE",
+    "trang_thai": "Ổn",
+    "ly_do_canh_bao": ""
+  },
+  {
+    "id": "TL04",
+    "tieu_de": "Top 12 webs học tiếng anh mất gốc",
+    "mon_hoc": "Tiếng Anh",
+    "loai_tai_lieu": "Tổng hợp website học tập",
+    "link": "https://simpleenglish.com.vn/12-website-hoc-tieng-anh-mat-goc-mien-phi/",
+    "nguoi_chia_se": "Chưa rõ",
+    "trang_thai": "Ổn",
+    "ly_do_canh_bao": ""
+  },
+  {
+    "id": "TL05",
+    "tieu_de": "Đề cương ôn tập kiểm tra kthp",
+    "mon_hoc": "Chưa rõ",
+    "loai_tai_lieu": "Đề cương ôn tập",
+    "link": "Chưa rõ",
+    "nguoi_chia_se": "Chưa rõ",
+    "trang_thai": "Thiếu thông tin",
+    "ly_do_canh_bao": "Thiếu tên môn học và thiếu link tài liệu."
+  },
+  {
+    "id": "TL06",
+    "tieu_de": "Full bộ đề thi kèm đáp án của các năm trước",
+    "mon_hoc": "Chưa rõ",
+    "loai_tai_lieu": "Bộ đề thi kèm đáp án",
+    "link": "Chưa rõ",
+    "nguoi_chia_se": "Chưa rõ",
+    "trang_thai": "Cảnh báo",
+    "ly_do_canh_bao": "Rao bán bộ đề thi kèm đáp án các năm trước (\"50 cá\"), vi phạm bản quyền/liêm chính học thuật; đồng thời không nêu rõ môn học, không có link công khai và yêu cầu để lại SĐT liên hệ riêng."
+  },
+  {
+    "id": "TL07",
+    "tieu_de": "Bộ ôn tập Toán rời rạc",
+    "mon_hoc": "Toán rời rạc",
+    "loai_tai_lieu": "Tài liệu ôn tập",
+    "link": "https://www.studocu.vn/.../truong.../toan-roi-rac/5444137",
+    "nguoi_chia_se": "Chưa rõ",
+    "trang_thai": "Thiếu thông tin",
+    "ly_do_canh_bao": "Link tài liệu bị cắt/thiếu đường dẫn đầy đủ (chứa dấu '...'), không thể truy cập trực tiếp."
+  },
+  {
+    "id": "TL08",
+    "tieu_de": "10 ĐỘNG TÁC THỂ DỤC CƠ BẢN DÀNH CHO SINH VIÊN NĂM 1",
+    "mon_hoc": "Thể dục",
+    "loai_tai_lieu": "Chưa rõ",
+    "link": "https://l1nq.com/de885gw",
+    "nguoi_chia_se": "Chưa rõ",
+    "trang_thai": "Cảnh báo",
+    "ly_do_canh_bao": "Sử dụng link rút gọn đáng ngờ (https://l1nq.com/de885gw), không rõ đích đến thực tế."
+  },
+  {
+    "id": "TL09",
+    "tieu_de": "Giáo trình triết học",
+    "mon_hoc": "Triết học",
+    "loai_tai_lieu": "Giáo trình",
+    "link": "https://l1nq.com/k5vwrnv",
+    "nguoi_chia_se": "Chưa rõ",
+    "trang_thai": "Cảnh báo",
+    "ly_do_canh_bao": "Sử dụng link rút gọn đáng ngờ (https://l1nq.com/k5vwrnv), không rõ đích đến thực tế và kêu gọi inbox riêng để nhận thêm tài liệu."
+  },
+  {
+    "id": "TL10",
+    "tieu_de": "Một số câu trắc nghiệm về Cơ Sở Văn Hóa Việt Nam",
+    "mon_hoc": "Cơ Sở Văn Hóa Việt Nam",
+    "loai_tai_lieu": "Câu hỏi trắc nghiệm",
+    "link": "https://l1nq.com/9cww5tz",
+    "nguoi_chia_se": "Chưa rõ",
+    "trang_thai": "Cảnh báo",
+    "ly_do_canh_bao": "Sử dụng link rút gọn đáng ngờ (https://l1nq.com/9cww5tz), không rõ đích đến thực tế và kêu gọi inbox riêng để nhận bộ trắc nghiệm đầy đủ."
+  }
+]
